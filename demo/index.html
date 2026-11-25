@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Halsa | Wholesale Analytics</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="../data/synthetic/scenario.js"></script>
+  <script defer src="dashboard.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">H</span>
+      <div><strong>Halsa</strong><span>Wholesale analytics</span></div>
+    </div>
+    <nav aria-label="Dashboard views">
+      <a href="#overview"><span aria-hidden="true">▦</span> Overview</a>
+      <a href="#b2b"><span aria-hidden="true">▤</span> B2B tracking</a>
+      <a href="#customers"><span aria-hidden="true">◫</span> Customer insights</a>
+    </nav>
+    <div class="sidebar-note">
+      <strong>Reporting scope</strong>
+      <span>Stationery wholesale · Türkiye</span>
+      <span>January–June 2025</span>
+    </div>
+  </aside>
+  <main id="main" tabindex="-1">
+    <header class="topbar">
+      <span>Halsa / Reporting</span>
+      <strong class="synthetic">Synthetic Data / Illustrative Demo</strong>
+    </header>
+    <section id="overview" class="view" aria-labelledby="overview-title">
+      <header class="view-header">
+        <div>
+          <h1 id="overview-title">Dashboard overview</h1>
+          <p>A six-month snapshot of wholesale sales and order activity.</p>
+        </div>
+        <span class="period">Jan–Jun 2025</span>
+      </header>
+      <div class="kpis" id="kpis"></div>
+      <div class="overview-grid">
+        <section class="panel chart-panel" aria-labelledby="monthly-title">
+          <h2 id="monthly-title">Monthly net sales</h2>
+          <p>Net sales by order date · TRY</p>
+          <div class="chart" id="sales-chart" role="img"></div>
+        </section>
+        <section class="panel products" aria-labelledby="products-title">
+          <h2 id="products-title">Product sales</h2>
+          <p>Ranked by net sales · TRY</p>
+          <ol id="product-list"></ol>
+        </section>
+      </div>
+    </section>
+    <section id="b2b" class="view" aria-labelledby="b2b-title" hidden>
+      <header class="view-header">
+        <div>
+          <h1 id="b2b-title">B2B tracking</h1>
+          <p>Reconcile customer registrations with observed sales-channel activity.</p>
+        </div>
+        <span class="period">Jan–Jun 2025</span>
+      </header>
+      <section class="panel data-panel" aria-labelledby="b2b-table-title">
+        <div class="panel-top">
+          <h2 id="b2b-table-title">Registration and channel evidence</h2>
+          <p>Registration reflects exact customer-code matches in the supplied list.</p>
+        </div>
+        <div class="filters">
+          <label>Search <input type="search" id="b2b-search" placeholder="Customer name or code"></label>
+          <label>B2B Kaydı
+            <select id="registration-filter">
+              <option value="">All statuses</option>
+              <option value="registered">Registered</option>
+              <option value="unlisted">Not on list</option>
+              <option value="review">Needs review</option>
+            </select>
+          </label>
+          <label>İzahat <select id="reason-filter"><option value="">All explanations</option></select></label>
+        </div>
+        <div class="table-wrap" role="region" aria-label="B2B registration results" tabindex="0">
+          <table>
+            <thead><tr><th scope="col">Customer</th><th scope="col">B2B Kaydı</th><th scope="col" class="number">B2B orders</th><th scope="col">İzahat</th></tr></thead>
+            <tbody id="b2b-rows"></tbody>
+          </table>
+        </div>
+        <p class="table-foot" id="b2b-count" role="status"></p>
+      </section>
+    </section>
+    <section id="customers" class="view" aria-labelledby="customer-title" hidden>
+      <header class="view-header">
+        <div>
+          <h1 id="customer-title">Customer insights</h1>
+          <p>Compare purchasing across two quarters and spot accounts for follow-up.</p>
+        </div>
+        <span class="period">Q1 vs. Q2 2025</span>
+      </header>
+      <div class="kpis insights-kpis" id="customer-kpis"></div>
+      <section class="panel data-panel" aria-labelledby="customer-table-title">
+        <div class="panel-top customer-panel-top">
+          <div>
+            <h2 id="customer-table-title">Net sales by customer</h2>
+            <p>Average order value uses distinct orders. A dash means the metric is unavailable.</p>
+          </div>
+          <label>Sales trend
+            <select id="trend-filter">
+              <option value="">All trends</option>
+              <option>Growing</option>
+              <option>Declining</option>
+              <option>Inactive in Q2</option>
+              <option>First sale in Q2</option>
+            </select>
+          </label>
+        </div>
+        <div class="table-wrap" role="region" aria-label="Customer sales comparison" tabindex="0">
+          <table>
+            <thead><tr><th scope="col">Customer</th><th scope="col">Trend</th><th scope="col" class="number">Q1 sales</th><th scope="col" class="number">Q2 sales</th><th scope="col" class="number">Change</th><th scope="col" class="number">Q2 avg. order</th></tr></thead>
+            <tbody id="customer-rows"></tbody>
+          </table>
+        </div>
+        <p class="table-foot" id="customer-count" role="status"></p>
+      </section>
+    </section>
+  </main>
+</body>
+</html>
