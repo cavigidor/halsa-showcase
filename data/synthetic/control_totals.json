@@ -1,0 +1,1133 @@
+{
+ "baseline": {
+  "asof": "2026-10-31",
+  "lines": 11466,
+  "all_time_net": 83383242,
+  "ytd": {
+   "revenue": 13797579,
+   "orders": 530,
+   "customers": 76,
+   "average_order": 26033.1679245283,
+   "b2b_share": 0.31811298199488475
+  },
+  "prior_ytd": {
+   "revenue": 13953198,
+   "orders": 526,
+   "customers": 80,
+   "average_order": 26526.99239543726,
+   "b2b_share": 0.22922630353270984
+  },
+  "trend": {
+   "declining": 29,
+   "growing": 25,
+   "new": 7,
+   "returned": 1,
+   "stable": 14,
+   "stopped": 12
+  },
+  "segments": {
+   "active": 60,
+   "closed": 3,
+   "dormant": 23,
+   "inactive": 9,
+   "new": 7
+  },
+  "winback": [
+   {
+    "code": "C-1087",
+    "tier": 1,
+    "total": 1096745,
+    "last": "2024-10-27"
+   },
+   {
+    "code": "C-1084",
+    "tier": 1,
+    "total": 889330,
+    "last": "2025-07-11"
+   },
+   {
+    "code": "C-1017",
+    "tier": 1,
+    "total": 675342,
+    "last": "2025-09-21"
+   },
+   {
+    "code": "C-1098",
+    "tier": 1,
+    "total": 668472,
+    "last": "2025-08-22"
+   },
+   {
+    "code": "C-1081",
+    "tier": 1,
+    "total": 666861,
+    "last": "2024-07-18"
+   },
+   {
+    "code": "C-1082",
+    "tier": 1,
+    "total": 622610,
+    "last": "2023-05-09"
+   },
+   {
+    "code": "C-1049",
+    "tier": 1,
+    "total": 571730,
+    "last": "2024-07-13"
+   },
+   {
+    "code": "C-1083",
+    "tier": 1,
+    "total": 448101,
+    "last": "2024-06-05"
+   },
+   {
+    "code": "C-1034",
+    "tier": 1,
+    "total": 442031,
+    "last": "2025-02-15"
+   },
+   {
+    "code": "C-1035",
+    "tier": 1,
+    "total": 407164,
+    "last": "2024-05-05"
+   },
+   {
+    "code": "C-1092",
+    "tier": 2,
+    "total": 256976,
+    "last": "2023-07-17"
+   },
+   {
+    "code": "C-1003",
+    "tier": 2,
+    "total": 231018,
+    "last": "2025-10-09"
+   },
+   {
+    "code": "C-1060",
+    "tier": 3,
+    "total": 236353,
+    "last": "2025-10-03"
+   },
+   {
+    "code": "C-1057",
+    "tier": 3,
+    "total": 158892,
+    "last": "2025-07-02"
+   },
+   {
+    "code": "C-1028",
+    "tier": 3,
+    "total": 154667,
+    "last": "2025-06-15"
+   }
+  ],
+  "pairs": [
+   [
+    "Filing",
+    "Desk accessories",
+    12,
+    12,
+    1.0,
+    2.62069
+   ],
+   [
+    "Filing",
+    "Paper",
+    12,
+    12,
+    1.0,
+    2.171429
+   ],
+   [
+    "School sets",
+    "Writing",
+    25,
+    25,
+    1.0,
+    1.853659
+   ],
+   [
+    "School sets",
+    "Notebooks",
+    25,
+    25,
+    1.0,
+    1.206349
+   ],
+   [
+    "Filing",
+    "Writing",
+    12,
+    8,
+    0.666667,
+    1.235772
+   ],
+   [
+    "Writing",
+    "School sets",
+    41,
+    25,
+    0.609756,
+    1.853659
+   ]
+  ],
+  "recommendations": {
+   "C-1087": {
+    "reorder": [
+     "P405",
+     "P103",
+     "P402",
+     "P403"
+    ],
+    "gaps": [
+     "P206"
+    ],
+    "skipped": [
+     "P105"
+    ]
+   },
+   "C-1084": {
+    "reorder": [
+     "P802",
+     "P801",
+     "P102",
+     "P607"
+    ],
+    "gaps": [],
+    "skipped": []
+   },
+   "C-1017": {
+    "reorder": [
+     "P405",
+     "P404",
+     "P401",
+     "P705"
+    ],
+    "gaps": [
+     "P505"
+    ],
+    "skipped": [
+     "P406"
+    ]
+   },
+   "C-1098": {
+    "reorder": [
+     "P306",
+     "P307",
+     "P303",
+     "P107"
+    ],
+    "gaps": [],
+    "skipped": [
+     "P304"
+    ]
+   },
+   "C-1081": {
+    "reorder": [
+     "P503",
+     "P502",
+     "P501",
+     "P101"
+    ],
+    "gaps": [],
+    "skipped": []
+   },
+   "C-1082": {
+    "reorder": [
+     "P404",
+     "P403",
+     "P703",
+     "P202"
+    ],
+    "gaps": [
+     "P505"
+    ],
+    "skipped": [
+     "P203"
+    ]
+   },
+   "C-1049": {
+    "reorder": [
+     "P807",
+     "P102",
+     "P802",
+     "P805"
+    ],
+    "gaps": [],
+    "skipped": []
+   },
+   "C-1083": {
+    "reorder": [
+     "P307",
+     "P703",
+     "P303",
+     "P301"
+    ],
+    "gaps": [],
+    "skipped": [
+     "P304"
+    ]
+   },
+   "C-1034": {
+    "reorder": [
+     "P805",
+     "P602",
+     "P601",
+     "P107"
+    ],
+    "gaps": [],
+    "skipped": []
+   },
+   "C-1035": {
+    "reorder": [
+     "P102",
+     "P205",
+     "P201",
+     "P202"
+    ],
+    "gaps": [
+     "P505"
+    ],
+    "skipped": [
+     "P203"
+    ]
+   },
+   "C-1092": {
+    "reorder": [
+     "P403",
+     "P202",
+     "P404",
+     "P701"
+    ],
+    "gaps": [
+     "P505"
+    ],
+    "skipped": []
+   },
+   "C-1003": {
+    "reorder": [
+     "P305",
+     "P805",
+     "P301",
+     "P707"
+    ],
+    "gaps": [],
+    "skipped": [
+     "P304"
+    ]
+   },
+   "C-1060": {
+    "reorder": [
+     "P204",
+     "P101",
+     "P805",
+     "P102"
+    ],
+    "gaps": [],
+    "skipped": []
+   },
+   "C-1057": {
+    "reorder": [
+     "P703",
+     "P401",
+     "P403",
+     "P601"
+    ],
+    "gaps": [
+     "P206"
+    ],
+    "skipped": []
+   },
+   "C-1028": {
+    "reorder": [
+     "P306",
+     "P302",
+     "P303",
+     "P704"
+    ],
+    "gaps": [],
+    "skipped": []
+   }
+  },
+  "b2b": {
+   "buying": 29,
+   "lapsed": 16,
+   "never_used": 19,
+   "not_listed": 28,
+   "verify_buyer": 3,
+   "verify_invoice": 2,
+   "verify_space": 2
+  },
+  "registration_only": [
+   "C-0907",
+   "C-0932"
+  ],
+  "inventory": {
+   "discontinued": 4,
+   "excess": 8,
+   "healthy": 31,
+   "reorder": 13
+  },
+  "inventory_value": 3383147,
+  "receivables": {
+   "0-30": 1406297,
+   "31-60": 1311338,
+   "61-90": 502147,
+   "90+": 157153,
+   "credit": -21000
+  },
+  "outreach": {
+   "C-1003": "no_record",
+   "C-1008": "contacted",
+   "C-1014": "followup_overdue",
+   "C-1016": "contacted",
+   "C-1017": "followup_today",
+   "C-1018": "reactivated",
+   "C-1025": "contacted",
+   "C-1028": "followup_planned",
+   "C-1029": "followup_planned",
+   "C-1034": "contacted",
+   "C-1035": "contacted",
+   "C-1049": "no_record",
+   "C-1057": "no_record",
+   "C-1060": "no_record",
+   "C-1067": "reactivated",
+   "C-1068": "reactivated",
+   "C-1079": "reactivated",
+   "C-1081": "no_record",
+   "C-1082": "no_record",
+   "C-1083": "no_record",
+   "C-1084": "no_record",
+   "C-1087": "no_record",
+   "C-1092": "no_record",
+   "C-1098": "no_record"
+  },
+  "queue": [
+   [
+    "C-1014",
+    "followup"
+   ],
+   [
+    "C-1017",
+    "followup"
+   ],
+   [
+    "C-1087",
+    "winback"
+   ],
+   [
+    "C-1084",
+    "winback"
+   ],
+   [
+    "C-1098",
+    "winback"
+   ],
+   [
+    "C-1081",
+    "winback"
+   ],
+   [
+    "C-1082",
+    "winback"
+   ],
+   [
+    "C-1049",
+    "winback"
+   ],
+   [
+    "C-1083",
+    "winback"
+   ],
+   [
+    "C-1034",
+    "winback"
+   ],
+   [
+    "C-1035",
+    "winback"
+   ],
+   [
+    "C-1092",
+    "winback"
+   ],
+   [
+    "C-1003",
+    "winback"
+   ],
+   [
+    "C-1060",
+    "winback"
+   ],
+   [
+    "C-1057",
+    "winback"
+   ],
+   [
+    "C-1075",
+    "decline"
+   ],
+   [
+    "C-1038",
+    "decline"
+   ],
+   [
+    "C-1099",
+    "decline"
+   ],
+   [
+    "C-1031",
+    "decline"
+   ],
+   [
+    "C-1067",
+    "decline"
+   ],
+   [
+    "C-1001",
+    "decline"
+   ],
+   [
+    "C-1091",
+    "decline"
+   ],
+   [
+    "C-1046",
+    "decline"
+   ],
+   [
+    "C-1090",
+    "decline"
+   ],
+   [
+    "C-1013",
+    "decline"
+   ],
+   [
+    "C-1016",
+    "decline"
+   ],
+   [
+    "C-1019",
+    "decline"
+   ],
+   [
+    "C-1096",
+    "decline"
+   ],
+   [
+    "C-1061",
+    "decline"
+   ],
+   [
+    "C-1008",
+    "decline"
+   ],
+   [
+    "C-1025",
+    "decline"
+   ],
+   [
+    "C-1064",
+    "decline"
+   ],
+   [
+    "C-1050",
+    "decline"
+   ],
+   [
+    "C-1101",
+    "decline"
+   ],
+   [
+    "C-1056",
+    "decline"
+   ],
+   [
+    "C-1026",
+    "decline"
+   ]
+  ]
+ },
+ "refreshed": {
+  "asof": "2026-11-30",
+  "lines": 11600,
+  "all_time_net": 84506181,
+  "ytd": {
+   "revenue": 14920518,
+   "orders": 569,
+   "customers": 77,
+   "average_order": 26222.35149384886,
+   "b2b_share": 0.32016368332520356
+  },
+  "prior_ytd": {
+   "revenue": 14893138,
+   "orders": 561,
+   "customers": 80,
+   "average_order": 26547.483065953653,
+   "b2b_share": 0.230306064443907
+  },
+  "trend": {
+   "declining": 30,
+   "growing": 27,
+   "new": 7,
+   "returned": 1,
+   "stable": 12,
+   "stopped": 11
+  },
+  "segments": {
+   "active": 60,
+   "closed": 3,
+   "dormant": 22,
+   "inactive": 10,
+   "new": 7
+  },
+  "winback": [
+   {
+    "code": "C-1087",
+    "tier": 1,
+    "total": 1096745,
+    "last": "2024-10-27"
+   },
+   {
+    "code": "C-1084",
+    "tier": 1,
+    "total": 889330,
+    "last": "2025-07-11"
+   },
+   {
+    "code": "C-1017",
+    "tier": 1,
+    "total": 675342,
+    "last": "2025-09-21"
+   },
+   {
+    "code": "C-1098",
+    "tier": 1,
+    "total": 668472,
+    "last": "2025-08-22"
+   },
+   {
+    "code": "C-1081",
+    "tier": 1,
+    "total": 666861,
+    "last": "2024-07-18"
+   },
+   {
+    "code": "C-1082",
+    "tier": 1,
+    "total": 622610,
+    "last": "2023-05-09"
+   },
+   {
+    "code": "C-1049",
+    "tier": 1,
+    "total": 571730,
+    "last": "2024-07-13"
+   },
+   {
+    "code": "C-1083",
+    "tier": 1,
+    "total": 448101,
+    "last": "2024-06-05"
+   },
+   {
+    "code": "C-1035",
+    "tier": 1,
+    "total": 407164,
+    "last": "2024-05-05"
+   },
+   {
+    "code": "C-1092",
+    "tier": 2,
+    "total": 256976,
+    "last": "2023-07-17"
+   },
+   {
+    "code": "C-1003",
+    "tier": 2,
+    "total": 231018,
+    "last": "2025-10-09"
+   },
+   {
+    "code": "C-1060",
+    "tier": 3,
+    "total": 236353,
+    "last": "2025-10-03"
+   },
+   {
+    "code": "C-1057",
+    "tier": 3,
+    "total": 158892,
+    "last": "2025-07-02"
+   },
+   {
+    "code": "C-1028",
+    "tier": 3,
+    "total": 154667,
+    "last": "2025-06-15"
+   }
+  ],
+  "pairs": [
+   [
+    "Filing",
+    "Desk accessories",
+    12,
+    12,
+    1.0,
+    2.566667
+   ],
+   [
+    "Filing",
+    "Paper",
+    12,
+    12,
+    1.0,
+    2.2
+   ],
+   [
+    "School sets",
+    "Writing",
+    25,
+    25,
+    1.0,
+    1.878049
+   ],
+   [
+    "School sets",
+    "Notebooks",
+    25,
+    25,
+    1.0,
+    1.241935
+   ],
+   [
+    "Filing",
+    "Writing",
+    12,
+    8,
+    0.666667,
+    1.252033
+   ],
+   [
+    "Writing",
+    "School sets",
+    41,
+    25,
+    0.609756,
+    1.878049
+   ],
+   [
+    "Paper",
+    "Art supplies",
+    35,
+    21,
+    0.6,
+    1.155
+   ],
+   [
+    "Art supplies",
+    "Paper",
+    40,
+    21,
+    0.525,
+    1.155
+   ]
+  ],
+  "recommendations": {
+   "C-1087": {
+    "reorder": [
+     "P405",
+     "P103",
+     "P402",
+     "P403"
+    ],
+    "gaps": [
+     "P206",
+     "P307"
+    ],
+    "skipped": [
+     "P105"
+    ]
+   },
+   "C-1084": {
+    "reorder": [
+     "P802",
+     "P801",
+     "P102",
+     "P607"
+    ],
+    "gaps": [],
+    "skipped": []
+   },
+   "C-1017": {
+    "reorder": [
+     "P405",
+     "P404",
+     "P401",
+     "P705"
+    ],
+    "gaps": [
+     "P505",
+     "P307"
+    ],
+    "skipped": [
+     "P406"
+    ]
+   },
+   "C-1098": {
+    "reorder": [
+     "P306",
+     "P307",
+     "P303",
+     "P107"
+    ],
+    "gaps": [],
+    "skipped": [
+     "P304"
+    ]
+   },
+   "C-1081": {
+    "reorder": [
+     "P503",
+     "P502",
+     "P501",
+     "P101"
+    ],
+    "gaps": [
+     "P701"
+    ],
+    "skipped": []
+   },
+   "C-1082": {
+    "reorder": [
+     "P404",
+     "P403",
+     "P203",
+     "P703"
+    ],
+    "gaps": [
+     "P505",
+     "P307"
+    ],
+    "skipped": []
+   },
+   "C-1049": {
+    "reorder": [
+     "P807",
+     "P102",
+     "P802",
+     "P805"
+    ],
+    "gaps": [],
+    "skipped": []
+   },
+   "C-1083": {
+    "reorder": [
+     "P307",
+     "P703",
+     "P303",
+     "P301"
+    ],
+    "gaps": [],
+    "skipped": [
+     "P304"
+    ]
+   },
+   "C-1035": {
+    "reorder": [
+     "P102",
+     "P205",
+     "P201",
+     "P203"
+    ],
+    "gaps": [
+     "P505"
+    ],
+    "skipped": []
+   },
+   "C-1092": {
+    "reorder": [
+     "P403",
+     "P202",
+     "P404",
+     "P701"
+    ],
+    "gaps": [
+     "P505",
+     "P307"
+    ],
+    "skipped": []
+   },
+   "C-1003": {
+    "reorder": [
+     "P305",
+     "P805",
+     "P301",
+     "P707"
+    ],
+    "gaps": [],
+    "skipped": [
+     "P304"
+    ]
+   },
+   "C-1060": {
+    "reorder": [
+     "P204",
+     "P101",
+     "P805",
+     "P102"
+    ],
+    "gaps": [],
+    "skipped": []
+   },
+   "C-1057": {
+    "reorder": [
+     "P703",
+     "P401",
+     "P403",
+     "P601"
+    ],
+    "gaps": [
+     "P206",
+     "P307"
+    ],
+    "skipped": []
+   },
+   "C-1028": {
+    "reorder": [
+     "P306",
+     "P302",
+     "P303",
+     "P704"
+    ],
+    "gaps": [],
+    "skipped": []
+   }
+  },
+  "b2b": {
+   "buying": 29,
+   "lapsed": 16,
+   "never_used": 19,
+   "not_listed": 28,
+   "verify_buyer": 3,
+   "verify_invoice": 2,
+   "verify_space": 2
+  },
+  "registration_only": [
+   "C-0907",
+   "C-0932"
+  ],
+  "inventory": {
+   "discontinued": 4,
+   "excess": 8,
+   "healthy": 34,
+   "reorder": 10
+  },
+  "inventory_value": 3128043,
+  "receivables": {
+   "0-30": 829397,
+   "31-60": 891033,
+   "61-90": 596358,
+   "90+": 178688,
+   "credit": -21000
+  },
+  "outreach": {
+   "C-1003": "no_record",
+   "C-1008": "contacted",
+   "C-1014": "followup_overdue",
+   "C-1016": "contacted",
+   "C-1017": "followup_today",
+   "C-1018": "reactivated",
+   "C-1025": "contacted",
+   "C-1028": "followup_planned",
+   "C-1029": "followup_planned",
+   "C-1034": "reactivated",
+   "C-1035": "contacted",
+   "C-1049": "no_record",
+   "C-1057": "no_record",
+   "C-1060": "no_record",
+   "C-1067": "reactivated",
+   "C-1068": "reactivated",
+   "C-1079": "reactivated",
+   "C-1081": "no_record",
+   "C-1082": "no_record",
+   "C-1083": "no_record",
+   "C-1084": "no_record",
+   "C-1087": "no_record",
+   "C-1092": "no_record",
+   "C-1098": "no_record"
+  },
+  "queue": [
+   [
+    "C-1014",
+    "followup"
+   ],
+   [
+    "C-1017",
+    "followup"
+   ],
+   [
+    "C-1087",
+    "winback"
+   ],
+   [
+    "C-1084",
+    "winback"
+   ],
+   [
+    "C-1098",
+    "winback"
+   ],
+   [
+    "C-1081",
+    "winback"
+   ],
+   [
+    "C-1082",
+    "winback"
+   ],
+   [
+    "C-1049",
+    "winback"
+   ],
+   [
+    "C-1083",
+    "winback"
+   ],
+   [
+    "C-1035",
+    "winback"
+   ],
+   [
+    "C-1092",
+    "winback"
+   ],
+   [
+    "C-1003",
+    "winback"
+   ],
+   [
+    "C-1060",
+    "winback"
+   ],
+   [
+    "C-1057",
+    "winback"
+   ],
+   [
+    "C-1075",
+    "decline"
+   ],
+   [
+    "C-1038",
+    "decline"
+   ],
+   [
+    "C-1099",
+    "decline"
+   ],
+   [
+    "C-1091",
+    "decline"
+   ],
+   [
+    "C-1067",
+    "decline"
+   ],
+   [
+    "C-1001",
+    "decline"
+   ],
+   [
+    "C-1046",
+    "decline"
+   ],
+   [
+    "C-1031",
+    "decline"
+   ],
+   [
+    "C-1090",
+    "decline"
+   ],
+   [
+    "C-1013",
+    "decline"
+   ],
+   [
+    "C-1096",
+    "decline"
+   ],
+   [
+    "C-1019",
+    "decline"
+   ],
+   [
+    "C-1016",
+    "decline"
+   ],
+   [
+    "C-1050",
+    "decline"
+   ],
+   [
+    "C-1025",
+    "decline"
+   ],
+   [
+    "C-1061",
+    "decline"
+   ],
+   [
+    "C-1008",
+    "decline"
+   ],
+   [
+    "C-1056",
+    "decline"
+   ],
+   [
+    "C-1064",
+    "decline"
+   ],
+   [
+    "C-1026",
+    "decline"
+   ],
+   [
+    "C-1073",
+    "decline"
+   ]
+  ]
+ },
+ "refresh": {
+  "received": 145,
+  "published": 134,
+  "held": 6,
+  "duplicates": 2,
+  "out_of_scope": 3,
+  "published_net": 1122939,
+  "issues": {
+   "ambiguous_customer": 1,
+   "duplicate_record": 2,
+   "foreign_currency": 1,
+   "invalid_date": 1,
+   "missing_amount": 2,
+   "missing_order_account": 1,
+   "possible_duplicate": 1,
+   "source_conflict": 2,
+   "unknown_customer": 1
+  },
+  "reconciliation": {
+   "after_export": 1,
+   "amount_differs": 2,
+   "matched": 31,
+   "not_comparable": 6,
+   "only_excel": 1
+  }
+ }
+}

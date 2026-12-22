@@ -1,0 +1,11 @@
+{
+  "name": "halsa-showcase",
+  "private": true,
+  "description": "Test tooling for the Halsa portfolio demo. The demo itself has no dependencies.",
+  "scripts": {
+    "test": "node --test tests/engine.test.cjs",
+    "test:browser": "node --test tests/browser.test.cjs",
+    "screenshots": "node tests/screenshots.cjs"
+  },
+  "devDependencies": { "playwright": "1.56.1" }
+}
