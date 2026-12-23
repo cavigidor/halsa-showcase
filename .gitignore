@@ -6,3 +6,5 @@ node_modules/
 *.xlsx
 *.xls
 *.db
+*.sqlite*
+test-results/
